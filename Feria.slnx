@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="Feria.App/Feria.App.csproj" />
+  <Project Path="Feria/Feria.csproj" />
+</Solution>
